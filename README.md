@@ -94,12 +94,11 @@ client/
 
 ## 🎥 Walkthrough video
 
-> _Add your public Google Drive / YouTube link here._ — a short explanation of the
-> animation and interaction decisions above.
+https://www.loom.com/share/0fff687dfc2a41ecbd9409914eb0a96b
 
 ## 📐 Design
 
-> _Add your public Figma file link here._
+https://www.figma.com/design/GuwS4ixKCmu4Non9D1xMHi/Xai-Intelligence-Workspace?node-id=1003-271&t=ckfXvP7AzYMjFvlZ-1
 
 ## ☁️ Deployment
 
@@ -108,4 +107,4 @@ Deployed to **Netlify** as a static site. `netlify.toml` sets the build command
 direct navigation resolves to `index.html`. No environment variables, serverless
 functions, or server runtime are required.
 
-> _Add your live URL here._
+https://xai-intelligence-work.netlify.app/
